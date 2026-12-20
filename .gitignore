@@ -1,0 +1,9 @@
+# Build outputs
+source/bin/
+source/obj/
+.vs/
+*.user
+
+# OS files
+Thumbs.db
+Desktop.ini
